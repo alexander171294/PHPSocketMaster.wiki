@@ -3,3 +3,5 @@
 [Eventos](https://github.com/alexander171294/PHPSocketMaster/wiki/onEvent-Funciones)
 
 [Socket Modo Cliente](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-cliente)
+
+[Socket Modo Servidor](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-Servidor)
