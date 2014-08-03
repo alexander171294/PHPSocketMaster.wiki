@@ -1,3 +1,5 @@
 [Introduccion](https://github.com/alexander171294/PHPSocketMaster/wiki/Gu%C3%ADa-b%C3%A1sica-de-PHPSocketMaster)
 
 [Eventos](https://github.com/alexander171294/PHPSocketMaster/wiki/onEvent-Funciones)
+
+[Socket Modo Cliente](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-cliente)
