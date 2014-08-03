@@ -7,10 +7,10 @@ Luego solo necesita incluir el archivo de interface iSocketMaster (El resto de l
 
 En terminos generales para crear un socket usted debe crear una nueva clase extendiendo a SocketMaster para escribir el código que se ejecutará al ocurrir un evento.
 
-`// example of implementation of Class Socket Master
-class Socket extends SocketMaster
-{
-}`
+`// example of implementation of Class Socket Master`
+`class Socket extends SocketMaster`
+`{`
+`}`
 
 # Eventos de SocketMaster
 
