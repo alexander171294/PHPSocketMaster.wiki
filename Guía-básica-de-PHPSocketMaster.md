@@ -26,6 +26,6 @@ puede ver mas detalles [aquí](https://github.com/alexander171294/PHPSocketMaste
 
 # Modos de uso
 
-Por un lado la clase Socket puede ser usado como cliente o para conectarse a un servidor vease Socket en modo Cliente.
+Por un lado la clase Socket puede ser usado como cliente o para conectarse a un servidor vease [Socket en modo cliente](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-cliente).
 
 Por otro lado la clase Socket puede ser usada como servidor para servir nuevas conexiones entrantes, se pone el socket a la escucha y este empezará a recibir las solicitudes de conexion creando nuevas instancias de socket para que usted utilice las conexiones individualmente como objetos. vease Socket en modo Servidor.
