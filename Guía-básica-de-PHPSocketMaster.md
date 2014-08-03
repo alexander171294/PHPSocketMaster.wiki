@@ -5,7 +5,7 @@ Luego solo necesita incluir el archivo de interface iSocketMaster (El resto de l
 
 # Creacion de una Socket
 
-En terminos generales para crear un socket usted debe crear una nueva clase extendiendo a SocketMaster para escribir el código que se ejecutará al ocurrir un evento.
+En terminos generales para crear un socket usted debe crear una nueva clase extendiendo a SocketMaster para escribir el código que se ejecutará al ocurrir un evento (cuando el socket esté instanciado le pueden ocurrir modificaciones y estas llevarán a la ejecución de funciones que representen los eventos ocurridos).
 
 `// example of implementation of Class Socket Master`
 
@@ -22,6 +22,7 @@ En terminos generales para crear un socket usted debe crear una nueva clase exte
 * onReceiveMessage
 * onError
 * onNewConnection
+puede ver mas detalles [aquí](https://github.com/alexander171294/PHPSocketMaster/wiki/onEvent-Funciones)
 
 # Modos de uso
 
