@@ -47,3 +47,7 @@ Dado el inconveniente de accept el cual espera a la existencia de conexiones ent
 `public function send($message)`
 
 Si existe una conexión abierta, send puede enviar mensajes por el socket, en caso de ocurrir algún problema se generará el evento onError.
+
+***
+
+Todas estas funciones no solo son de la instancia de SocketMaster sino que también son válidas en SocketBridge (por lo que existen en los sockets creados a partir de la función accept)
