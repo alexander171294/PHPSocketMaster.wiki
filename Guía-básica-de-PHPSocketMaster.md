@@ -1,0 +1,27 @@
+# Dependencias funcionales
+
+Los requicitos de la clase PHPSocketMaster son relativamente pocos, para su funcionamiento unicamente necesitas que tu instalación de php soporte las funciones de sockets básicas que utiliza php.
+Luego solo necesita incluir el archivo de interface iSocketMaster (El resto de los archivos se cargan por si solos como dependencias de SocketMaster).
+
+# Creacion de una Socket
+
+En terminos generales para crear un socket usted debe crear una nueva clase extendiendo a SocketMaster para escribir el código que se ejecutará al ocurrir un evento.
+
+`// example of implementation of Class Socket Master
+class Socket extends SocketMaster
+{
+}`
+
+# Eventos de SocketMaster
+
+* onConnect
+* onDisconnect
+* onReceiveMessage
+* onError
+* onNewConnection
+
+# Modos de uso
+
+Por un lado la clase Socket puede ser usado como cliente o para conectarse a un servidor vease Socket en modo Cliente.
+
+Por otro lado la clase Socket puede ser usada como servidor para servir nuevas conexiones entrantes, se pone el socket a la escucha y este empezará a recibir las solicitudes de conexion creando nuevas instancias de socket para que usted utilice las conexiones individualmente como objetos. vease Socket en modo Servidor.
