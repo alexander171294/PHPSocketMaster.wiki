@@ -7,3 +7,5 @@
 [Socket Modo Servidor](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-Servidor)
 
 [Funciones del Socket](https://github.com/alexander171294/PHPSocketMaster/wiki/Funciones-del-Socket)
+
+[WebSocket](https://github.com/alexander171294/PHPSocketMaster/wiki/PHPSocketMaster-como-WebSocket)
