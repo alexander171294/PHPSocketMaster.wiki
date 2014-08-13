@@ -37,6 +37,7 @@ Si la conexión es exitosa genera el evento onConnect de la actual instancia.
 `public function refresh()`
 
 Revisa la existencia de nuevos mensajes entrantes, si es que existen los recive llamando a una función interna diseñada para dicha tarea, además genera el evento onReceiveMessage enviando como parámetro el mensaje recibido (Recuerde que las funciones de refrescado no esperan hasta que ocurra el cambio, lo revisan en el momento y si existe el cambio generan el evento, de lo contrario no, por lo que generalmente son implementadas en bucles que llaman regularmente a dichas funciones para verificar cambios).
+13/ago/14: se implementó el retorno de un valor boolean para especificar si se detectaron cambios o no en el socket.
 
 ### refreshListen
 `public function refreshListen(SocketEventReceptor $Callback)`
