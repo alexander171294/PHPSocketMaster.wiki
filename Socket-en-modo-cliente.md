@@ -31,5 +31,7 @@ Con unset usted elimina el objeto, por lo cual si quiciera reconectar ese socket
 Luego usted puede cambiar los valores de la direccion y el puerto y realizar la conexión, o simplemente realizar de nuevo la conexión sin establecer nuevos valores (se utilizarán los de la conexión anterior)
 
 `$example->address = 'localhost';`
+
 `$example->port = 75;`
+
 `$example->connect();`
