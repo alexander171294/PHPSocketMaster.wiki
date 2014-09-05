@@ -46,3 +46,35 @@ El valor de dicha propiedad resulta ser un arreglo asociativo que contiene las c
 Puedes utilizar var_dump para revisar el valor de dicha propiedad:
 
 `var_dump($http->response);`
+
+### Peticiones POST
+
+En relación a las peticiones get es relativamente parecido su funcionamiento, una petición post se puede realizar de la siguiente manera:
+
+`$http->post(resource, array);`
+
+Donde resource es similar a la petición get, con la excepción que aquí se puede agregar variables enviadas por "get" para que por ejemplo php las agarre en el arreglo $_GET.
+
+Array resulta ser identico a la petición get, representa las variables que se enviarán en la petición, y sus valores respectivos. Es un arreglo asociativo con la misma estructura.
+
+Ejemplo: enviar variables usuario y pass con valores alex y 1234 al siguiente recurso de la web ejemplo.com:
+
+> http://ejemplo.com/index.php?action=login
+
+El código que efectuaría la petición anterior sería el siguiente:
+
+`$http->post('index.php?action=login',array('usuario' => 'alex', 'pass' => '1234'));`
+
+La respuesta de esta petición será de igual forma y de igual estructura guardada en un arreglo dentro de la propiedad response del objeto en $http y puede ser manipulado de igual forma que con las peticiones get.
+
+### Manipulación de cookies
+
+En ésta versión, a la primer solicitud ya sea get o post, las cookies serán nulas, si en el constructor se establece saveHeaders con valor true (el segundo parametro es true), se guardarán las cookies que se reciban, a partir de ese momento, siempre que la propiedad saveHeaders sea de valor verdadero, todas las cookies que sean entregadas en los resultados de las peticiones serán almacenadas, y salvo que se establezca un nuevo valor para una cookie existente, la misma mantendrá su valor a lo largo de la ejecución de la clase.
+
+En cualquier momento se puede establecer que no se guarden las nuevas cookies y valores cambiando la propiedad saveHeaders por el valor false:
+
+`$http->saveHeaders = false;`
+
+Tenga en cuenta que ésto NO borra las cookies, solo evita que se guarden nuevas cookies y nuevos valores a partir de ese momento.
+
+La versión actual no tiene soporte para borrar cookies, guardar cookies, y cargar cookies, no obstante se pretende que se puedan guardar las cookies en cualquier momento, y también cargarlas para que por ejemplo la primer petición no tenga las cookies vacías, sino que pueda tener cookies de una ejecución anterior.
