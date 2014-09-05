@@ -9,3 +9,5 @@
 [Funciones del Socket](https://github.com/alexander171294/PHPSocketMaster/wiki/Funciones-del-Socket)
 
 [WebSocket](https://github.com/alexander171294/PHPSocketMaster/wiki/PHPSocketMaster-como-WebSocket)
+
+[Cliente HTTP](https://github.com/alexander171294/PHPSocketMaster/wiki/PHPSocket-como-cliente-HTTP)
