@@ -9,7 +9,7 @@ En próximas actualizaciones implementaremos funciones que permitan almacenar la
 
 ### Creando el objeto y dependencias
 
-`require('../../src/iSocketMaster.php');
-
-require('../../src/iHttpClient.php');`
+`require('../../src/iSocketMaster.php');`
+``
+`require('../../src/iHttpClient.php');`
 
