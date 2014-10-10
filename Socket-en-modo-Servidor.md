@@ -36,4 +36,5 @@ Nuestra recomendación es que guarde este $socket para luego cuando se requiera 
 Además de crear una nueva instancia de newClient para el próximo cliente que acepte el listener.
 
 # Referencias generales
+[SocketBridge - Referencias generales](https://github.com/alexander171294/PHPSocketMaster/wiki/SocketBridge--Referencias-generales)
 [SocketEventReceptor - Referencias generales](https://github.com/alexander171294/PHPSocketMaster/wiki/SocketEventReceptor---Referencias-generales)
