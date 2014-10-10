@@ -22,8 +22,8 @@ Atención: es probable que la variable $message en servidores con windows devuel
 `$message = is_array($message) ? $message[0] : $message;`
 
 # Tratamiento
-SockentEventReceptor es en realidad una extensión de la clase SocketMaster por lo que se pueden llamar a las funciones internas de dicha clase usando el operador parent::, no obstante es probable que la unica función que usted pueda llegar a necesitar es send() para enviar un mensaje a ese cliente en particular, para lo cual desde una funcion interna puede utilizar por ejemplo:
+SockentEventReceptor es en realidad una extensión de la clase SocketMaster por lo que se pueden llamar a las funciones internas de dicha clase usando el operador $this->, no obstante es probable que la unica función que usted pueda llegar a necesitar es send() para enviar un mensaje a ese cliente en particular, para lo cual desde una funcion interna puede utilizar por ejemplo:
 
-`parent::send('mimensaje');`
+`$this->send('mimensaje');`
 
 Atención: en websockets también funciona este sistema, pero internamente se agrega una función intermediaria para enmascarar los mensajes resultantes.
