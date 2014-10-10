@@ -37,4 +37,5 @@ Además de crear una nueva instancia de newClient para el próximo cliente que a
 
 # Referencias generales
 [SocketBridge - Referencias generales](https://github.com/alexander171294/PHPSocketMaster/wiki/SocketBridge--Referencias-generales)
+
 [SocketEventReceptor - Referencias generales](https://github.com/alexander171294/PHPSocketMaster/wiki/SocketEventReceptor---Referencias-generales)
