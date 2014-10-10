@@ -34,3 +34,6 @@ En cualquiera de los dos casos cuando la conexión se haga efectiva esto llamar�
 Del Listen, para que usted decida que hacer con este nuevo socket que es instancia de SocketBridge (una extensión de SocketMaster diseñada para hacer de puente entre SocketMaster y SocketEventReceptor), a partir de este momento todos los eventos de este nuevo socket serán ejecutados de la clase newClient, mientras que el listener seguirá ejecutando los eventos de la clase Listen.
 Nuestra recomendación es que guarde este $socket para luego cuando se requiera utilizarle para mandar mensajes o lo que sea necesario mediante esta conexion.
 Además de crear una nueva instancia de newClient para el próximo cliente que acepte el listener.
+
+# Referencias generales
+[SocketEventReceptor - Referencias generales](https://github.com/alexander171294/PHPSocketMaster/wiki/SocketEventReceptor---Referencias-generales)
