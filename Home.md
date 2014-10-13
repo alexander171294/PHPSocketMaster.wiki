@@ -6,10 +6,12 @@ I need a translator.
 
 
 ***
-Actual Stable Version: 0.3.1
+Actual Stable Version: 0.4
 [Download Stable Version](https://github.com/alexander171294/PHPSocketMaster/archive/master.zip)
 
-Actual version in develop: 0.4
+Cambios de esta version [Aquí](https://github.com/alexander171294/PHPSocketMaster/blob/master/CHANGELOG)
+
+Actual version in develop: 1.0
 [Download developer version](https://github.com/alexander171294/PHPSocketMaster/archive/develop.zip)
 
 ***
