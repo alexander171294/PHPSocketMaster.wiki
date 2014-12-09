@@ -11,3 +11,5 @@
 [WebSocket](https://github.com/alexander171294/PHPSocketMaster/wiki/PHPSocketMaster-como-WebSocket)
 
 [Cliente HTTP](https://github.com/alexander171294/PHPSocketMaster/wiki/PHPSocket-como-cliente-HTTP)
+
+[Sockets Multihilo](https://github.com/alexander171294/PHPSocketMaster/wiki/Multihilos-ThreadedSocketMaster)
