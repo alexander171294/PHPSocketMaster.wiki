@@ -66,12 +66,18 @@ actualmente no se llegó muy lejos con el desarrollo de la versión de component
 
 Ninguna de las dos opciones (ThreadedSocketMaster o WThreads) funciona actualmente.
 
-ThreadedSocketMaster:
+**ThreadedSocketMaster**
+
 S.O. Linux/Windows
+
 Estado: inestable
+
 Futurología: desarrollo pausado.
 
-WThreads
+**WThreads**
+
 S.O. Windows
+
 Estado: Iniciando desarrollo
+
 Futurología: desarrollo en curso.
