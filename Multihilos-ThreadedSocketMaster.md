@@ -12,6 +12,8 @@ También se puede dejar a la espera de una respuesta a un socket y seguir realiz
 PHP no tiene control nativo de hilos, de modo que es necesaria la utilización de pThreads, que resulta ser una librería experimental para php.
 Actualmente pThreads tiene bastantes limitaciones, y está complicando bastante mi trabajo a la hora de implementar dichos hilos, puesto que me trae problemas con las referencias de los objetos.
 
+[Ver como configurar php](https://github.com/alexander171294/PHPSocketMaster/wiki/PHP-con-soporte-para-multihilos)
+
 ## ¿Cómo afectará mi código?
 
 En cuestión de sintaxis (Esto es en las especificaciones de la definición) entre PHPSocketMaster y ThreadedPHPSocketMaster (sin y con hilos), no hay diferencia, las funciones publicas son las mismas, las clases tienen los mismos nombres, de hecho ambas clases SocketMaster y ThreadedSocketMaster utilizan la misma interface para garantizar que no habrá problemas de compatibilidad.
