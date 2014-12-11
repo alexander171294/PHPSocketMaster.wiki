@@ -44,6 +44,19 @@ Revisa la existencia de nuevos mensajes entrantes, si es que existen los recive 
 
 Dado el inconveniente de accept el cual espera a la existencia de conexiones entrantes frenando el programa hasta que esto ocurra (y puede ser nunca), se desarrolló esta función que verifica la existencia de conexiones entrantes para que cuando se llame a accept se conozca la existencia de una conexion entrante, de este modo el código no se paraliza, ya que es una comprobación para el instante actual y no se frena el código si no hay conexiones entrantes, por lo que se pueden realizar otras tareas como revisar los mensajes en los sockets actualmente abiertos, enviar mensajes y luego volver a revisar si hay nuevas conexiones entrantes.
 
+### loop_refreshListen
+
+`public function loop_refreshListen(SocketEventReceptor $Callback, &$clients, $type);`
+
+Ésta función es la que crea un bucle interno para ejecutar refreshListen, permite que usted no tenga que desarrollar el bucle, y se gestiona por si solo, al ser de forma interna tiene soporte oficial y puede evitarle bastantes dolores de cabeza, problemas y bugs que puedan surgir de sus errores, puesto que si bien podemos tener problemas, nosotros los vamos ajustando con el tiempo y las quejas.
+Pero no todo es color de rosas, la desventaja es la limitación que trae el no poder agregar más tareas al bucle. Si usted necesita realizar algo que no puede funcionar con este bucle, le recomendamos que cree su propio bucle, de lo contrario que utilice esta función.
+
+### loop_refresh
+
+`public function loop_refresh();`
+
+Función equivalente a loop_refreshListen pero para refrezcar clientes sockets. Con mismas ventajas, desventajas y sugerencias.
+
 ### send
 `public function send($message)`
 
