@@ -2,7 +2,7 @@
 
 ## Ventajas
 
-PHPSocketMaster actualmente trabaja sin hilos, esto es, que se atiene a un solo bucle principal para refrescar el estado de cada socket que se maneje, para poder dilucidar si hay o no hay cambios, nuevos mensajes, etc.
+PHPSocketMaster por defecto trabaja sin hilos, esto es, que se atiene a un solo bucle principal para refrescar el estado de cada socket que se maneje, para poder dilucidar si hay o no hay cambios, nuevos mensajes, etc.
 Esto trae bastantes inconvenientes, es bastante limitado, y evita que se realicen tareas mientras el bucle de refrezco se está ejecutando.
 Si se utilizan hilos, el bucle de refrezco pasa a un segundo plano, dejando al programa libre de hacer lo que le plazca mientras corre en segundo plano las comprobaciones de cambios de estados de los sockets.
 También se puede dejar a la espera de una respuesta a un socket y seguir realizando tareas hasta que llegue dicha respuesta, y un sinfin de utilidades.
