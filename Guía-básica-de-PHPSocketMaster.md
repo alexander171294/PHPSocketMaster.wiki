@@ -5,7 +5,7 @@ Luego solo necesita incluir el archivo de interface iSocketMaster (El resto de l
 Para configurar php para utilizar Sockets por favor revisa la siguiente documentación aquí.
 
 PHPSocketMaster con multihilos por el momento es experimental y solo funciona en la versión en desarrollo.
-Para configurar php con multihilos usted debe llevar a cabo algunos pasos que puede ver en la sección correspondiente de Threads.
+Para configurar php con multihilos usted debe llevar a cabo algunos pasos que puede ver en la sección correspondiente [Sockets Multihilo](https://github.com/alexander171294/PHPSocketMaster/wiki/Multihilos-ThreadedSocketMaster).
 
 # Creacion de una Socket
 
