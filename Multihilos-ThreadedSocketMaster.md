@@ -31,15 +31,25 @@ Si no quieres utilizar hilos, no escribas la linea que define SCKM_THREAD. Cuand
 
 ## ¿Qué cosas funcionarán con hilos?
 
-Actualmente se está implementando únicamente hilos en instancias individuales utilizadas en modo cliente, por lo tanto, si pones los sockets en modo escucha, aquellas nuevas conexiones no ingresarán en nuevos hilos.
+Actualmente deberían funcionar tanto clientes individuales en hilos separados, como sockets a la escucha y sockets creados a partir de sockets a la escucha.
+
+## Detalles cruciales
+
+Un socket es elevado a un hilo propio en el momento en que se llama a la función connect(); de dicho socket para conectarse a un servidor y se efectúa la conexión.
+
+Un socket es elevado a un hilo propio cuando es creado al aceptar una conexión, cuando llega al evento onNewConnection el socket ya se encuentra en un hilo propio.
+
+Un socket **NO** pasa a un hilo propio al llamar a la función listen, de modo que por más que usted tenga definida la constante SCKM_THREAD, cuando cree su socket y lo ponga a la escucha, el mismo no pasará a un hilo nuevo, de modo que usted necesita encargarse de llamar a las funciones de refrezcado correspondiente.
+No obstante, es posible elevar el socket a la escucha a su propio hilo, luego de escribir $misocket->Listen(); puede escribir $misocket->start(); para iniciar un nuevo hilo.
+Si usted inicia un socket a la escucha en un nuevo hilo, el mismo automáticamente ejecutará las funciones de refrezcado, utilizando la funcion loop_refreshListen, pero usted debe pasar los parámetros de loop_refreshListen.
 
 ## ¿Debo llamar al bucle refreshLoop o crear un bucle para refresh?
 
-NO, la clase se encarga automáticamente de llamar a dicha función al ejecutar la función connect satisfactoriamente.
+NO, la clase se encarga automáticamente de llamar a dicha función al elevarse a un hilo por cualquiera de los métodos anteriores.
 
 # ADVERTENCIA
 
-Los hilos en PHPSocketMaster son experimentales, y hasta la versión en curso no funcionan o su funcionamiento puede ser inesperado. Nuestra recomendación es que no utilices el modo de hilos, con el tiempo será ajustado finamente hasta lograr una estabilidad relativamente buena, entonces es probable que optemos por cambiar la estructura principal directamente a hilos y dejar de forma opcional sin hilos con una constante (inversamente al funcionamiento actual).
+Los hilos en PHPSocketMaster son experimentales, y hasta la versión en curso su funcionamiento puede ser inesperado. Nuestra recomendación es que no utilices el modo de hilos a menos de que sepas lo que haces (Ésto es, que no estás utilizando hilos para un entorno de producción, sin las pruebas necesarias).
 
 **No use hilos salvo que esté completamente seguro de lo que está haciendo.**
 
@@ -64,7 +74,7 @@ actualmente no se llegó muy lejos con el desarrollo de la versión de component
 
 ### Resumen:
 
-Ninguna de las dos opciones (ThreadedSocketMaster o WThreads) funciona actualmente.
+La clase WThreads no funciona actualmente. En cambio la clase ThreadedSocketMaster es funcional pero experimental de modo que su implementación para un entorno de producción está desaconcejado.
 
 **ThreadedSocketMaster**
 
