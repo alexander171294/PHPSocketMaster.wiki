@@ -1,7 +1,11 @@
-# Dependencias funcionales
+# Dependencias
 
 Los requicitos de la clase PHPSocketMaster son relativamente pocos, para su funcionamiento unicamente necesitas que tu instalación de php soporte las funciones de sockets básicas que utiliza php.
 Luego solo necesita incluir el archivo de interface iSocketMaster (El resto de los archivos se cargan por si solos como dependencias de SocketMaster).
+Para configurar php para utilizar Sockets por favor revisa la siguiente documentación aquí.
+
+PHPSocketMaster con multihilos por el momento es experimental y solo funciona en la versión en desarrollo.
+Para configurar php con multihilos usted debe llevar a cabo algunos pasos que puede ver en la sección correspondiente de Threads.
 
 # Creacion de una Socket
 
