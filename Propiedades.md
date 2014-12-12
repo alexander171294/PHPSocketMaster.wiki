@@ -60,10 +60,6 @@ Devuelve SCKM_UNKNOWN, SCKM_CLIENT o SCKM_SERVER dependiendo si es un socket que
 
 Devuelve SCKM_WEB o SCKM_BASIC dependiendo si es un socket que utiliza el protocolo web o es un socket regular. (Recordemos que el socket a la escucha siempre será un socket de tipo SCKM_BASIC por más que esté aceptando conexiones de tipo websocket)
 
-### LocalIP
-
-Devuelve la dirección IP de la máquina local.
-
 ### State
 
 Devuelve si el socket se encuentra conectado o no.
