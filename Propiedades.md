@@ -38,6 +38,16 @@ Establece u obtiene el recurso de tipo socket que utilizará la clase, (Resource
 
 ## Futuros
 
+### Domain
+
+Especifica la familia de protocolos que va a usar por el socket.
+
+SCKM_INET Protocolos basados en Internet IPv4. TCP y UDP son protocolos comunes de esta familia de protocolos. 
+
+SCKM_INET6 Protocolos basados en Internet IPv6. TCP y UDP son protocolos comunes de esta familia de protocolos. 
+
+SCKM_UNIX Familia de protocolos de comunicación local. Alta eficacia y baja sobrecarga la hacen una gran forma de IPC (Interprocess Communication - Comunicación entre procesos). 
+
 ### Protocol
 
 Establece o devuelve el protocolo que utilizara el Socket. Puede tomar uno de los dos siguientes valores: SCKM_TCP y SCKM_UDP.
