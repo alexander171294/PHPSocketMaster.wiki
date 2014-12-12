@@ -56,7 +56,7 @@ Establece o devuelve el protocolo que utilizara el Socket. Puede tomar uno de lo
 
 Devuelve SCKM_UNKNOWN, SCKM_CLIENT o SCKM_SERVER dependiendo si es un socket que aún no está definido, un socket utilizado para conectarse a algún host, o un socket que se encuentra a la escucha respectivamente.
 
-### PType
+### Type
 
 Devuelve SCKM_WEB o SCKM_BASIC dependiendo si es un socket que utiliza el protocolo web o es un socket regular. (Recordemos que el socket a la escucha siempre será un socket de tipo SCKM_BASIC por más que esté aceptando conexiones de tipo websocket)
 
