@@ -34,5 +34,14 @@ Esta función es ejecutada en un contexto de Escucha, cuando se utiliza PHPSocke
 
 ### onSendComplete
 
+`public function onSendComplete($message);`
+
+Esta función es llamada cuando se envía satisfactoriamente un mensaje, el cual se encuentra contenido en la variable $message.
+
 ### onSendRequest
 
+`public function onSendRequest(&$cancel, $message);`
+
+Esta función es llamada cuando se solicita enviar un mensaje por el socket, el parámetro $cancel es utilizado para informar a PHPSocketMaster si se decea cancelar el envío de dicho mensaje, únicamente es necesario setear la variable en true y se cancelará el envío del mensaje, en la variable $message encontraremos el mensaje que se decea enviar.
+
+`$cancel = false;`
