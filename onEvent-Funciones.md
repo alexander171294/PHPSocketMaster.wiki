@@ -1,12 +1,12 @@
 # Events
 
-### OnConnect
+### onConnect
 
 `public function onConnect()`
 
 La función onConnect de base es una función abstracta que debe ser sobreescrita a la hora de extender la clase socket, dicha función es ejecutada cuando se realiza una conexión exitosa del socket actual.
 
-### OnDisconnect
+### onDisconnect
 
 `public function onDisconnect()`
 
@@ -29,3 +29,10 @@ La función onError es de base también una función abstracta que debe ser sobr
 `public function onNewConnection(SocketBridge $socket)`
 
 Esta función es ejecutada en un contexto de Escucha, cuando se utiliza PHPSocketMaster para escuchar conexiones entrantes, una vez que se acepta una conexión nueva entrante, esta función es ejecutada. Si se quiere usar la clase SocketMaster, de igual manera al extender dicha clase es necesario que se sobreescriba el metodo aunque no se le de una implementación más que nula, pero por la estructura actual de SocketMaster debe ser sobreescrita.
+
+# Nuevos Eventos PHPSocketMaster >1.0
+
+### onSendComplete
+
+### onSendRequest
+
