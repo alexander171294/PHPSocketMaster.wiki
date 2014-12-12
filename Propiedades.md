@@ -8,11 +8,33 @@ En ésta página se pretende establecer la lista de propiedades de los sockets.
 
 ### Address
 
+**PHPSocketMaster >0.1**
+
+`$socket->address;`
+
 Devuelve/establece la dirección local a la que se está escuchando o la dirección remota a la que se está conectando el socket
+
+> Seteable, Accesible externa, interna y desde eventos.
 
 ### Port
 
+**PHPSocketMaster >0.1**
+
+`$socket->port;`
+
 Establecer el puerto al que se va a conectar/escuchar.
+
+> Seteable, Accesible externa, interna y desde eventos.
+
+### socketRef
+
+**PHPSocketMaster >0.3**
+
+`$socket->socketRef`
+
+Establece u obtiene el recurso de tipo socket que utilizará la clase, (Resource (x) of type Socket).
+
+> Accesible externa e internamente.
 
 ## Futuros
 
