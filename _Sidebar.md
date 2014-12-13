@@ -1,4 +1,4 @@
-[Introduccion](https://github.com/alexander171294/PHPSocketMaster/wiki/Gu%C3%ADa-b%C3%A1sica-de-PHPSocketMaster)
+[Introduccion](https://github.com/alexander171294/PHPSocketMaster/wiki/Gu%C3%ADa-b%C3%A1sica-de-PHPSocketMaster)/[Introduction](https://github.com/alexander171294/PHPSocketMaster/wiki/Basic-guide-of-PHPSocketMaster)
 
 [Eventos](https://github.com/alexander171294/PHPSocketMaster/wiki/onEvent-Funciones)
 
