@@ -17,6 +17,8 @@ Cambios de esta version [Aquí](https://github.com/alexander171294/PHPSocketMast
 Versión actual en desarrollo: 1.1
 [Descargar versión de desarrolladores](https://github.com/alexander171294/PHPSocketMaster/archive/develop.zip)
 
+Hay un manual de sockets en php (usando nuestra librería) disponible para su descarga [aquí](https://www.dropbox.com/s/1hlx29717t1xeu8/sockets%20en%20php.pdf?dl=0)
+
 ***
 
 ### Ramas
