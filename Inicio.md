@@ -1,5 +1,6 @@
 # Bienvenido!
-`[English Version](next time :P)`
+[English Version](https://github.com/alexander171294/PHPSocketMaster/wiki)
+
 Bienvenido a la wiki de PHPSocketMaster
 
 Por el momento la wiki está muy poco traducida, de modo que la mayor parte del contenido se encuentra unicamente en español.
