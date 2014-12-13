@@ -15,3 +15,5 @@
 [Cliente HTTP](https://github.com/alexander171294/PHPSocketMaster/wiki/PHPSocket-como-cliente-HTTP)
 
 [Sockets Multihilo](https://github.com/alexander171294/PHPSocketMaster/wiki/Multihilos-ThreadedSocketMaster)
+
+[Sockets sin eventos](https://github.com/alexander171294/PHPSocketMaster/wiki/Sockets-sin-eventos)
