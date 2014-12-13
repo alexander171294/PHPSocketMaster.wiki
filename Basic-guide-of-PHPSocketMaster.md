@@ -11,7 +11,7 @@ To configure php with multithread you must perform some steps, and see the steps
 
 # Creation of socket
 
-En terminos generales para crear un socket usted debe crear una nueva clase extendiendo a SocketMaster para escribir el código que se ejecutará al ocurrir un evento (cuando el socket esté instanciado le pueden ocurrir modificaciones y estas llevarán a la ejecución de funciones que representen los eventos ocurridos).
+In general terms, for create a socket you have program a new class extends SocketMaster, for write the code to be executed at occur an event (when the socket is instantiated can ocur modifications and these will execute functions representing the events ocurred).
 
 `// example of implementation of Class Socket Master`
 
@@ -21,18 +21,20 @@ En terminos generales para crear un socket usted debe crear una nueva clase exte
 
 `}`
 
-# Eventos de SocketMaster
+# Events of SocketMaster
 
 * onConnect
 * onDisconnect
 * onReceiveMessage
 * onError
 * onNewConnection
+* onSendRequest
+* onSendComplete
 
-puede ver mas detalles [aquí](https://github.com/alexander171294/PHPSocketMaster/wiki/onEvent-Funciones)
+for view more details, view the link [here](https://github.com/alexander171294/PHPSocketMaster/wiki/onEvent-Funciones)
 
-# Modos de uso
+# Modes of use
 
-Por un lado la clase Socket puede ser usado como cliente o para conectarse a un servidor vease [Socket en modo cliente](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-cliente).
+On the one hand, the socket class can be used as client or in other words for connect to a server, view [Socket in mode client](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-cliente).
 
-Por otro lado la clase Socket puede ser usada como servidor para servir nuevas conexiones entrantes, se pone el socket a la escucha y este empezará a recibir las solicitudes de conexion creando nuevas instancias de socket para que usted utilice las conexiones individualmente como objetos. vease [Socket en modo servidor](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-Servidor).
+On the other hand, the socket class can be used as server, for serve new incomming connections, it gets the socket to listening and it initiate receive the incomming connections, making new instances of socketMaster for you use the connections individually as objects. view [Socket in server mode](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-Servidor).
