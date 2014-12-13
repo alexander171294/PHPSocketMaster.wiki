@@ -1,6 +1,6 @@
 # Introducción
 
-**Documentación en desarrollo**
+**Documentación en construcción**
 
 El soporte nativo para programación sin eventos se soporta a partir de la versión 1.0, para utilizarlo, usted debe implementar la clase void.socketMaster.php dentro de la carpeta src/package, cada ves que necesite crear una clase de eventos puede utilizar la misma, y luego chequear sus variables internas para comprobar los cambios de estado, los nuevos valores y los mensajes recibidos.
 
