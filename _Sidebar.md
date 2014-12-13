@@ -2,18 +2,18 @@
 
 [Eventos](https://github.com/alexander171294/PHPSocketMaster/wiki/onEvent-Funciones)/[Events](https://github.com/alexander171294/PHPSocketMaster/wiki/onEvent-functions)
 
-[Propiedades](https://github.com/alexander171294/PHPSocketMaster/wiki/Propiedades)
+[Propiedades](https://github.com/alexander171294/PHPSocketMaster/wiki/Propiedades)/properties
 
-[Socket Modo Cliente](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-cliente)
+[Socket Modo Cliente](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-cliente)/Client socket mode
 
-[Socket Modo Servidor](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-Servidor)
+[Socket Modo Servidor](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-Servidor)/Server socket mode
 
-[Funciones del Socket](https://github.com/alexander171294/PHPSocketMaster/wiki/Funciones-del-Socket)
+[Funciones del Socket](https://github.com/alexander171294/PHPSocketMaster/wiki/Funciones-del-Socket)/Socket functions
 
-[WebSocket](https://github.com/alexander171294/PHPSocketMaster/wiki/PHPSocketMaster-como-WebSocket)
+[WebSocket](https://github.com/alexander171294/PHPSocketMaster/wiki/PHPSocketMaster-como-WebSocket)/WebSockets
 
-[Cliente HTTP](https://github.com/alexander171294/PHPSocketMaster/wiki/PHPSocket-como-cliente-HTTP)
+[Cliente HTTP](https://github.com/alexander171294/PHPSocketMaster/wiki/PHPSocket-como-cliente-HTTP)/Http Client
 
-[Sockets Multihilo](https://github.com/alexander171294/PHPSocketMaster/wiki/Multihilos-ThreadedSocketMaster)
+[Sockets Multihilo](https://github.com/alexander171294/PHPSocketMaster/wiki/Multihilos-ThreadedSocketMaster)/Multithread sockets
 
-[Sockets sin eventos](https://github.com/alexander171294/PHPSocketMaster/wiki/Sockets-sin-eventos)
+[Sockets sin eventos](https://github.com/alexander171294/PHPSocketMaster/wiki/Sockets-sin-eventos)/Sockets without events
