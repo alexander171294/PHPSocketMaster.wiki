@@ -1,3 +1,5 @@
+[English version](https://github.com/alexander171294/PHPSocketMaster/wiki/onEvent-functions)
+
 # Events
 
 ### onConnect
