@@ -82,9 +82,9 @@ La clase WThreads no funciona actualmente. En cambio la clase ThreadedSocketMast
 
 S.O. Linux/Windows
 
-Estado: inestable
+Estado: estable/posibles bugs
 
-Futurología: desarrollo pausado.
+Futurología: desarrollo en curso.
 
 **WThreads**
 
