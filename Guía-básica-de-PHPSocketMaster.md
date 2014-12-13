@@ -28,6 +28,8 @@ En terminos generales para crear un socket usted debe crear una nueva clase exte
 * onReceiveMessage
 * onError
 * onNewConnection
+* onSendRequest
+* onSendComplete
 
 puede ver mas detalles [aquí](https://github.com/alexander171294/PHPSocketMaster/wiki/onEvent-Funciones)
 
