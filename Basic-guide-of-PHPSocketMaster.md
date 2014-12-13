@@ -2,14 +2,14 @@
 
 # Dependencies
 
-Los requicitos de la clase PHPSocketMaster son relativamente pocos, para su funcionamiento unicamente necesitas que tu instalación de php soporte las funciones de sockets básicas que utiliza php.
-Luego solo necesita incluir el archivo de interface iSocketMaster (El resto de los archivos se cargan por si solos como dependencias de SocketMaster).
-Para configurar php para utilizar Sockets por favor revisa la siguiente documentación aquí.
+The requirements of the class PHPSocketMaster is relatively few, for his performance only need to support sockets in php. For this reason, you need config the php.ini file. 
+Then only need include the file of interface iSocketMaster (The others files loading automatically with dependencies of SocketMaster).
+In order to config php for use Sockets, please review the documentation of php for enable sockets.
 
-PHPSocketMaster con multihilos por el momento es experimental y solo funciona en la versión en desarrollo.
-Para configurar php con multihilos usted debe llevar a cabo algunos pasos que puede ver en la sección correspondiente [Sockets Multihilo](https://github.com/alexander171294/PHPSocketMaster/wiki/Multihilos-ThreadedSocketMaster).
+PHPSocketMaster with multithreads for the moment is experimental and only work in the last version (1.0).
+To configure php with multithread you must perform some steps, and see the steps in next link: [Sockets MultiThread](https://github.com/alexander171294/PHPSocketMaster/wiki/Multihilos-ThreadedSocketMaster).
 
-# Creacion de una Socket
+# Creation of socket
 
 En terminos generales para crear un socket usted debe crear una nueva clase extendiendo a SocketMaster para escribir el código que se ejecutará al ocurrir un evento (cuando el socket esté instanciado le pueden ocurrir modificaciones y estas llevarán a la ejecución de funciones que representen los eventos ocurridos).
 
