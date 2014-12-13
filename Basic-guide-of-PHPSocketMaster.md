@@ -1,3 +1,5 @@
+[versión en español](https://github.com/alexander171294/PHPSocketMaster/wiki/Gu%C3%ADa-b%C3%A1sica-de-PHPSocketMaster)
+
 # Dependencies
 
 Los requicitos de la clase PHPSocketMaster son relativamente pocos, para su funcionamiento unicamente necesitas que tu instalación de php soporte las funciones de sockets básicas que utiliza php.
