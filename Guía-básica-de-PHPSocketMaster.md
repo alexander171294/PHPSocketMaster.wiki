@@ -6,7 +6,7 @@ Los requicitos de la clase PHPSocketMaster son relativamente pocos, para su func
 Luego solo necesita incluir el archivo de interface iSocketMaster (El resto de los archivos se cargan por si solos como dependencias de SocketMaster).
 Para configurar php para utilizar Sockets por favor revisa la siguiente documentación aquí.
 
-PHPSocketMaster con multihilos por el momento es experimental y solo funciona en la versión en desarrollo.
+PHPSocketMaster con multihilos por el momento es experimental y solo funciona en la versión actuál (1.0) y las versiones superiores que salgan.
 Para configurar php con multihilos usted debe llevar a cabo algunos pasos que puede ver en la sección correspondiente [Sockets Multihilo](https://github.com/alexander171294/PHPSocketMaster/wiki/Multihilos-ThreadedSocketMaster).
 
 # Creacion de una Socket
