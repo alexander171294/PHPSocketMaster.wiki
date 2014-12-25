@@ -17,3 +17,13 @@ Puede ver un ejemplo del uso de PHPSocketMaster para WebSocket usando el control
 
 Y puede ver el código del uso de PHPSocketMaster sin el control nativo de WebSocket (escribiendo las respuestas al protocolo) en:
 /examples/websocket/
+
+## Eventos
+
+En general los websockets tienen exactamente los mismos eventos que funcionan exactamente de la misma forma, hay pequeñas diferencias, sobre todo en el evento onConnect.
+
+### onConnect
+
+El evento onConnect es ejecutado dos veces cuando estamos trabajando con webSockets, la primera es exactamente igual que con un socketRegular, pero hay que tener en cuenta que en ese momento aún no se realizó el HandShake del protocolo websocket, de modo que si usted envía un mensaje en el evento onConnect creará un error en la conexión (En el futuro forzaremos a un error para avisar ésto).
+
+La segunda ejecución ocurre cuando el protocolo realiza exitosamente el HandShake, es comparable con la funcion Ready de jquery. En ese momento es posible enviar mensajes por el socket.
