@@ -2,7 +2,7 @@
 
 [Eventos](https://github.com/alexander171294/PHPSocketMaster/wiki/onEvent-Funciones)/[Events](https://github.com/alexander171294/PHPSocketMaster/wiki/onEvent-functions)
 
-[Propiedades](https://github.com/alexander171294/PHPSocketMaster/wiki/Propiedades)/properties
+[Propiedades](https://github.com/alexander171294/PHPSocketMaster/wiki/Propiedades)/[Properties](https://github.com/alexander171294/PHPSocketMaster/wiki/Properties)
 
 [Socket Modo Cliente](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-cliente)/Client socket mode
 
