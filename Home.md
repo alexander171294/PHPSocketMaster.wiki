@@ -8,7 +8,7 @@ For the moment, the wiki is incomplete, so the most of the content is only avail
 We need translators :(
 
 Note of Eberle Alexander:
-> I need to apologize for the poor translation, I do what I can, I'm not very knowledgeable about the English language.
+> I need to apologize for the poor translation, I do what I can, I'm not very knowledgeable about the English language. If you have any problem, you can also translate 
 
 ***
 Actual Version: 1.0.1 (IMPORTANT UPDATE OF 1.0)
