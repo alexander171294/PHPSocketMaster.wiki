@@ -11,7 +11,7 @@ Note of Eberle Alexander:
 > I need to apologize for the poor translation, I do what I can, I'm not very knowledgeable about the English language.
 
 ***
-Actual Version: 1.0
+Actual Version: 1.0.1 (IMPORTANT UPDATE OF 1.0)
 [Download stable version](https://github.com/alexander171294/PHPSocketMaster/archive/master.zip)
 
 Changelog of this version [Here](https://github.com/alexander171294/PHPSocketMaster/blob/master/CHANGELOG)
