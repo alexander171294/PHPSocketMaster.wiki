@@ -9,7 +9,7 @@ Necesitamos traductores
 
 
 ***
-Versión actual: 1.0
+Versión actual: 1.0.1 (ACTUALIZACIÓN IMPORTANTE DE LA VERSIÓN 1.0)
 [Descargar versión estable](https://github.com/alexander171294/PHPSocketMaster/archive/master.zip)
 
 Cambios de esta version [Aquí](https://github.com/alexander171294/PHPSocketMaster/blob/master/CHANGELOG)
