@@ -1,3 +1,5 @@
+[English version](https://github.com/alexander171294/PHPSocketMaster/wiki/Properties)
+
 # Introducción
 
 En ésta página se pretende establecer la lista de propiedades de los sockets.
