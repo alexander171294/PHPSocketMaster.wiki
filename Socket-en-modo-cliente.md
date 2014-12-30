@@ -1,3 +1,5 @@
+[English Version](https://github.com/alexander171294/PHPSocketMaster/wiki/Client-socket-mode)
+
 # Conexion
 
 Como se dice en la introducción para implementar un socket se debe crear una extensión de la clase SocketMaster, que implemente los eventos, para que nuestro codigo haga x cosa al ocurrir un evento.
