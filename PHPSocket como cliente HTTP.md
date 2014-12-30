@@ -1,4 +1,4 @@
-`**Atención** ésta documentación se encuentra obsoleta para la versión actualmente en la rama de develop, esta clase fué completamente reescrita.`
+`**Atención** ésta documentación se encuentra obsoleta.`
 
 ### Introducción
 HTTP Client es una clase extra para PHPSocketMaster, diseñada para realizar solicitudes a servidores http, por ejemplo para realizar una conexión y obtener el html de un sitio web x. La clase permite realizar unicamente peticiones Get y Post, además tiene la facultad de guardar las cookies que recibe, por lo que al realizar nuevas peticiones al sitio se reenvian las cookies, de modo que es posible por ejemplo ingresar y mantenerse conectado en facebook o cualquier otro sitio web, los ejemplos están hechos con foros SMF.
