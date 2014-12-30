@@ -4,7 +4,7 @@
 
 [Propiedades](https://github.com/alexander171294/PHPSocketMaster/wiki/Propiedades)/[Properties](https://github.com/alexander171294/PHPSocketMaster/wiki/Properties)
 
-[Socket Modo Cliente](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-cliente)/Client socket mode
+[Socket Modo Cliente](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-cliente)/[Client socket mode](https://github.com/alexander171294/PHPSocketMaster/wiki/Client-socket-mode)
 
 [Socket Modo Servidor](https://github.com/alexander171294/PHPSocketMaster/wiki/Socket-en-modo-Servidor)/Server socket mode
 
