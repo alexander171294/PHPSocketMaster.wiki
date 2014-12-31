@@ -6,8 +6,6 @@ En ésta página se pretende establecer la lista de propiedades de los sockets.
 
 # Listado
 
-## Actuales
-
 ### Address
 
 **PHPSocketMaster >0.1**
@@ -38,9 +36,9 @@ Establece u obtiene el recurso de tipo socket que utilizará la clase, (Resource
 
 > Accesible externa e internamente.
 
-## Futuros
-
 ### Domain
+
+**PHPSocketMaster >1.1**
 
 Especifica la familia de protocolos que va a usar por el socket.
 
@@ -52,16 +50,24 @@ SCKM_UNIX Familia de protocolos de comunicación local. Alta eficacia y baja sob
 
 ### Protocol
 
+**PHPSocketMaster >1.1**
+
 Establece o devuelve el protocolo que utilizara el Socket. Puede tomar uno de los dos siguientes valores: SCKM_TCP y SCKM_UDP.
 
 ### ConnectionType
+
+**PHPSocketMaster >1.1**
 
 Devuelve SCKM_UNKNOWN, SCKM_CLIENT o SCKM_SERVER dependiendo si es un socket que aún no está definido, un socket utilizado para conectarse a algún host, o un socket que se encuentra a la escucha respectivamente.
 
 ### Type
 
+**PHPSocketMaster >1.1**
+
 Devuelve SCKM_WEB o SCKM_BASIC dependiendo si es un socket que utiliza el protocolo web o es un socket regular. (Recordemos que el socket a la escucha siempre será un socket de tipo SCKM_BASIC por más que esté aceptando conexiones de tipo websocket)
 
 ### State
+
+**PHPSocketMaster >1.1**
 
 Devuelve si el socket se encuentra conectado o no.
