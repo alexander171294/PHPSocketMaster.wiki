@@ -9,35 +9,37 @@ SocketMaster when one reception occurs, and make a new connection, make a new ob
 In the chat example, is possible see in this class: /examples/server-chat/newClient.php. You note that is a extension of SocketEventReceptor (Abstract Class designed for new connections established using the connection reception).
 In this last extension, you write the code for the events in the clients of server, while in Listen you write the code for the events of scoket receptor.
 
-# Poniendo el SocketMaster a la escucha
+# Putting the socket to listen
 
-Una vez teniendo las extensiones de ambas clases, se instancia la extension de SocketMaster (el listener) y se ejecuta su función listen, al construir la instancia de la extension de SocketMaster (en el ejemplo es el listener), se deben pasar por parametros el nombre del host a la escucha (normalmente en todas las situaciónes es localhost o la ip local) y el puerto que se quiere escuchar (donde los clientes se conectarán).
+Once having the extensions of all classes, is instanced the extension of SocketMaster (the listener) and execute the function listen, at build the instance of the extension of SocketMaster (in the example is the listener), must be pass for parameters the name of the host at listen (normally in all situations is localhost or the ip of server), and the port that listen (where the clients connects).
 
 `$sock = new Socket('localhost', '2026');`
 
 `$sock->listen(); `
 
-Luego también creamos una instancia de la extensión de SocketEventReceptor que representa los códigos que se ejecutaran en las conexiones individuales y no en el socket que recibe conexiones nuevas. (en el ejemplo esta clase se llama newClient)
+Then create a instance of the extension of SocketEventReceptor that represent the codes execute in the connections, (not the listen socket) in the example is named newClient.
 
 `$NewClient = new newClient();`
 
-Creamos esta instancia para el proximo cliente que se conecte a nuestro server, nuestra recomendacion es crear una instancia para cada cliente en particular, de esa forma se pueden guardar datos individuales para cada cliente.
+Build this instance for the next client that connect to the server, our recomendation is make a new instance for each client, in this way we can save the individual data for each client.
 
-# Recepcion de conexiones
+# Recepiving new connections
 
-Dependiendo de la forma de trabajar se puede utilizar de dos formas, la primera es usar 
+Depends of the case, you have use a two options, the first is use:
 `$socket->refreshListen($NewClient);` 
-que comprobará el estado de las conexiones verificando si hay una nueva conexion, esto lo hará en este instante, de modo que si actualmente no hay nuevas conexiones seguirá con el código que se encuentre debajo de esta llamada, si ocurre que hay una nueva conexion esperando a ser aceptada, esta función llamará automáticamente a la función accept, por otra parte puedes usar directamente 
+Check the status of the connections checking for new connection, this will in this moment, but, if in this moment not have new connection waiting for accept, this function end and not accept future connections.
+If occurs exist new connection incomming waitin for accept, automatically call to:
 `$socket->accept($newClient);`
-sin utilizar refreshListen, la diferencia es que la función accept se frenará a esperar una nueva conexión sin proseguir con la ejecucion del código hasta que no haya una nueva conexión a la espera, dadas las limitaciones de php en cuanto a concurrencia, es probable que usted utilice en el 99% de los casos la función refreshListen para poder hacer otras comprobaciones sin tener que esperar nuevas conexiones, y verificar a diario si hay nuevas conexiones llamando múltiples veces a refreshListen.
 
-En cualquiera de los dos casos cuando la conexión se haga efectiva esto llamará a la función 
+The second option is use accept without refreshListen, the diff is that function accept stop te code and wait for a new connection, for the limitation of php related to concurrence, probably you use in the 99% of cases the function refreshListen.
+
+Anyway, when te connection is occurs this call to the event:
 `public function onNewConnection(SocketBridge $socket)`
-Del Listen, para que usted decida que hacer con este nuevo socket que es instancia de SocketBridge (una extensión de SocketMaster diseñada para hacer de puente entre SocketMaster y SocketEventReceptor), a partir de este momento todos los eventos de este nuevo socket serán ejecutados de la clase newClient, mientras que el listener seguirá ejecutando los eventos de la clase Listen.
-Nuestra recomendación es que guarde este $socket para luego cuando se requiera utilizarle para mandar mensajes o lo que sea necesario mediante esta conexion.
-Además de crear una nueva instancia de newClient para el próximo cliente que acepte el listener.
+Of listen socket, for you decide to do with new socket instanced of SocketBridge (an extension of socketMaster designed for work as bridge between SocketMaster and SocketEventReceptor) in this moment, all events of the new socket will be called of the class newClient, the listener continue executing the events of the class Listen.
+Our recomendation is save the $socket for future when is required for send messages or anithing else.
+Besides creating a new instance of newClient for the next client that accept the listener.
 
-# Referencias generales
-[SocketBridge - Referencias generales](https://github.com/alexander171294/PHPSocketMaster/wiki/SocketBridge--Referencias-generales)
+# General References
+[SocketBridge - General References](https://github.com/alexander171294/PHPSocketMaster/wiki/SocketBridge--Referencias-generales)
 
-[SocketEventReceptor - Referencias generales](https://github.com/alexander171294/PHPSocketMaster/wiki/SocketEventReceptor---Referencias-generales)
+[SocketEventReceptor - General References](https://github.com/alexander171294/PHPSocketMaster/wiki/SocketEventReceptor---Referencias-generales)
