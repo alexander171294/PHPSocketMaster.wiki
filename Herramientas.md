@@ -10,3 +10,17 @@ Para poder programar "limitadores" o eventos que ocurran cada tanto tiempo (Por 
 
 SetTimeOut permite ejecutar una función luego de x segundos, o repetirla cada x segundos.
 
+### Habilitar SetTimeOut
+
+Para poder utilizar setTimeOut usted debe incluir el trait timeOut, para ello debe agregar luego del inicio de su clase que estabelece los eventos, "use timeOut", por ejemplo:
+
+`class newClient extends SocketEventReceptor
+{
+    use timeOut;`
+
+o
+
+
+`class misocket extends SocketMaster
+{
+    use timeOut;`
