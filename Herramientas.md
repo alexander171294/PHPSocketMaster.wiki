@@ -38,3 +38,26 @@ Luego usted podrá utilizar las funciones SetTimeOut y timeOut_refresh, para que
 
 `}`
 
+### Utilizar setTimeOut
+
+En cualquier función de su código puede llamar a la función setTimeOut que formará parte de su clase luego de la linea `use timeOut;`
+
+Puede por ejemplo escribir
+
+`$this->setTimeOut(array($this, 'mensaje'), 10.5);`
+
+ésto ejecutará la función mensaje de ésta clase, cada 10 segundos y medio.
+
+### Parámetros:
+
+setTimeOut($CallBack, $time, $repeat, ...$params);
+
+**Callback** puede ser el nombre de una función global (no perteneciente a una clase) ej 'hola' llamará a hola(). Puede ser también una función de una clase estática ej: 'algo::funcion'. Puede ser una función de una instancia de una clase en particular usando un arreglo array(instancia, 'funcion') donde instancia puede ser también $this o self para establecer una función de esta clase.
+
+**Time** es la cantidad de segundos que tardará en ser ejecutada la función por ejemplo 10 segundos (acepta decimales).
+
+**repeat** si adquiere el valor true, la función será ejecutada cada $time, mientras que si es false la función será ejecutada una sola ves pasado el $time.
+
+Luego del tercer parámetro, el resto será enviado como parámetro a la función que se está llamando.
+
+Si usted tiene una versión vieja de php en la cual no se permite el operador ..., automáticamente será cargada una función de SetTimeOut que el cuarto parámetro sea un arreglo con los valores que serán pasados por parámetros a la función que sea llamada, array('param1', 'param2', 'param3') por ejemplo.
