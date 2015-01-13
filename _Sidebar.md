@@ -17,3 +17,5 @@
 [Sockets Multihilo](https://github.com/alexander171294/PHPSocketMaster/wiki/Multihilos-ThreadedSocketMaster)/Multithread sockets
 
 [Sockets sin eventos](https://github.com/alexander171294/PHPSocketMaster/wiki/Sockets-sin-eventos)/Sockets without events
+
+[Herramientas](https://github.com/alexander171294/PHPSocketMaster/wiki/Herramientas)/Tools
