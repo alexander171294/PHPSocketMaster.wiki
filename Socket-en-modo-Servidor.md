@@ -1,3 +1,5 @@
+[English Version](https://github.com/alexander171294/PHPSocketMaster/wiki/Server-socket-mode)
+
 Puedes ver un ejemplo de SocketMaster en modo servidor en examples/server-chat/server.php
 
 # Clases necesarias
