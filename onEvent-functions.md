@@ -32,8 +32,6 @@ The onDisconnect function is a abstract function to be rewritten at time of exte
 
 This function is executed in listening context, when use phpsocketmaster for listen incoming connections, after accept a new incoming connection, this function is automatically executed. If you use socketmaster class is need you rewrite this function but not implement (implement the null code), but in the present structure of SocketMaster is necessary rewrite this function.
 
-# New events on PHPSocketMaster >= 1.0
-
 ### onSendComplete
 
 `public function onSendComplete($message);`
@@ -47,3 +45,12 @@ This function is automatically called when you send message succesfully, the mes
 This function is automatically called when you request send a message by the socket, the parameter $cancel is used to report to PHPSocketMaster if you want cancel the send of message, only is necessary set the variable to true and then cancel send of message, in the $message variable, find the message to dispatch.
 
 `$cancel = false;`
+
+# New events in develop
+
+
+### onRefresh
+
+`public function onRefresh();`
+
+This function is automatically called when refresh the socket status (in the refresh loop).
