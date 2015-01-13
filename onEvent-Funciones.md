@@ -32,8 +32,6 @@ La función onError es de base también una función abstracta que debe ser sobr
 
 Esta función es ejecutada en un contexto de Escucha, cuando se utiliza PHPSocketMaster para escuchar conexiones entrantes, una vez que se acepta una conexión nueva entrante, esta función es ejecutada. Si se quiere usar la clase SocketMaster, de igual manera al extender dicha clase es necesario que se sobreescriba el metodo aunque no se le de una implementación más que nula, pero por la estructura actual de SocketMaster debe ser sobreescrita.
 
-# Nuevos Eventos PHPSocketMaster >1.0
-
 ### onSendComplete
 
 `public function onSendComplete($message);`
@@ -47,3 +45,11 @@ Esta función es llamada cuando se envía satisfactoriamente un mensaje, el cual
 Esta función es llamada cuando se solicita enviar un mensaje por el socket, el parámetro $cancel es utilizado para informar a PHPSocketMaster si se decea cancelar el envío de dicho mensaje, únicamente es necesario setear la variable en true y se cancelará el envío del mensaje, en la variable $message encontraremos el mensaje que se decea enviar.
 
 `$cancel = false;`
+
+# Nuevos eventos en desarrollo
+
+### onRefresh
+
+`public function onRefresh();`
+
+Esta función es llamada cuando se refrezca el estado del socket (en cada repetición del bucle de refrezco).
